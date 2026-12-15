@@ -357,9 +357,9 @@ export default function ForexTerminal() {
 	return (
 		<div className="terminal-shell">
 			<aside className="terminal-sidebar">
-				<a className="brand-lockup" href="#overview" aria-label="Pipwise home">
+				<a className="brand-lockup" href="#overview" aria-label="PIP BRIDGE-FX home">
 					<span className="brand-symbol">p<span>.</span></span>
-					<span className="brand-name">pipwise<span>markets</span></span>
+					<span className="brand-name">PIP<span>BRIDGE-FX</span></span>
 				</a>
 				<div className="workspace-label">WORKSPACE</div>
 				<nav className="side-nav" aria-label="Main navigation">
@@ -524,7 +524,7 @@ export default function ForexTerminal() {
 							<div className="watchlist-foot"><span><span className="live-dot" /> {mode === "live" ? "Selected MT5 quote · other prices indicative" : "Paper quotes"}</span><span>{markets.length} markets</span></div>
 						</section>
 					</div>
-					<footer className="terminal-footer"><span>© 2026 Pipwise Markets</span><span>{mode === "live" ? "Trading involves significant risk. Check broker symbols and lot sizes before placing orders." : "Paper trading only. Quotes and account values are simulated."}</span><a href="#risk-disclosure">Risk disclosure</a></footer>
+					<footer className="terminal-footer"><span>© 2026 PIP BRIDGE-FX</span><span>{mode === "live" ? "Trading involves significant risk. Check broker symbols and lot sizes before placing orders." : "Paper trading only. Quotes and account values are simulated."}</span><a href="#risk-disclosure">Risk disclosure</a></footer>
 				</main>
 			</div>
 		</div>

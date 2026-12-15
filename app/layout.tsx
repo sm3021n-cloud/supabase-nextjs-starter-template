@@ -15,19 +15,19 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Pipwise Markets | Forex trading",
-  description: "Explore currency markets and practice trading in a simulated forex terminal.",
+  title: "PIP BRIDGE-FX | Forex & crypto trading",
+  description: "Trade forex and crypto in paper mode or connect MetaTrader 5 for live quotes and orders.",
   openGraph: {
-    title: "Pipwise Markets | Forex trading",
-    description: "Explore currency markets and practice trading in a simulated forex terminal.",
-    siteName: "Pipwise Markets",
+    title: "PIP BRIDGE-FX | Forex & crypto trading",
+    description: "Trade forex and crypto in paper mode or connect MetaTrader 5 for live quotes and orders.",
+    siteName: "PIP BRIDGE-FX",
     locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "Pipwise Markets | Forex trading",
-    description: "Explore currency markets and practice trading in a simulated forex terminal.",
+    title: "PIP BRIDGE-FX | Forex & crypto trading",
+    description: "Trade forex and crypto in paper mode or connect MetaTrader 5 for live quotes and orders.",
   },
 };
 
