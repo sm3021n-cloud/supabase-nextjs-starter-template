@@ -91,6 +91,14 @@ Required at runtime when enabling Supabase auth:
 - `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_DEFAULT_KEY`
 - `NEXT_PUBLIC_SITE_URL`
 
+Optional live trading:
+- `MT5_BRIDGE_URL`
+- `MT5_BRIDGE_TOKEN`
+- `MT5_ALLOWED_USER_IDS`
+
+See [MT5 bridge integration](documentation/mt5-bridge.md) for the required API
+contract and live trading setup. Paper trading works without bridge settings.
+
 ## Auth & Middleware
 
 - Entry: `middleware.ts` delegates to `lib/supabase/middleware.updateSession()`.

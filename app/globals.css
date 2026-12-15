@@ -365,6 +365,11 @@ body {
   margin-left: auto;
 }
 
+.offline-dot {
+  background: var(--terminal-red);
+  box-shadow: 0 0 0 3px #f2798220;
+}
+
 .profile-button {
   display: flex;
   width: 100%;
@@ -680,6 +685,11 @@ body {
 .positive-chip {
   background: #20301e;
   color: var(--terminal-green);
+}
+
+.negative-chip {
+  background: #3a2329;
+  color: var(--terminal-red);
 }
 
 .win-bars {
@@ -1032,6 +1042,26 @@ body {
   font-size: 11px;
 }
 
+.mode-toggle {
+  cursor: pointer;
+  font: inherit;
+}
+
+.mode-toggle:hover {
+  border-color: #718b4e;
+}
+
+.mode-toggle:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.live-mode-pill {
+  border-color: #593941;
+  background: #281c22;
+  color: #ffb6bd;
+}
+
 .trade-pair-select > div:nth-child(2) span {
   overflow: hidden;
   color: #82909e;
@@ -1196,6 +1226,13 @@ body {
   transform: translateY(-1px);
 }
 
+.submit-order:disabled {
+  cursor: not-allowed;
+  filter: grayscale(0.7);
+  opacity: 0.6;
+  transform: none;
+}
+
 .buy-submit {
   background: var(--terminal-green);
   color: #19220e;
@@ -1310,6 +1347,21 @@ body {
 .positions-table td:last-child {
   padding-right: 0;
   font-weight: 600;
+}
+
+.position-close {
+  padding: 4px 7px;
+  border: 1px solid #55363d;
+  border-radius: 4px;
+  background: #281c22;
+  color: #ffb6bd;
+  font-size: 9px;
+  cursor: pointer;
+}
+
+.position-close:disabled {
+  cursor: wait;
+  opacity: 0.55;
 }
 
 .table-pair {
